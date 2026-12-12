@@ -34,18 +34,12 @@
     "xmrw5": {
       "version": "1.0.1",
       "file_name": "downloads/LUMEN-Heartbeat-Watch5.face",
-      "versionCode": 65537,
-      "updatelogs": [
-        {
-          "version": "1.0.1",
-          "content": "修复watch5黑屏问题"
-        }
-      ]
+      "versionCode": 65537
     },
     "xmrw6": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/LUMEN-Heartbeat-Watch6.face",
-      "versionCode": 65536
+      "versionCode": 65537
     }
   },
   "ext": {}
