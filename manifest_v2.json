@@ -22,24 +22,48 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "file_name": "downloads/LUMEN-Heartbeat-Band9Pro.face",
-      "versionCode": 66048
+      "versionCode": 66049,
+      "updatelogs": [
+        {
+          "version": "1.2.1",
+          "content": "优化包体大小\n修复心率数字模糊效果不均问题"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1.2.1",
       "file_name": "downloads/LUMEN-Heartbeat-Band10Pro.face",
-      "versionCode": 65536
+      "versionCode": 66049,
+      "updatelogs": [
+        {
+          "version": "1.2.1",
+          "content": "优化包体大小\n修复心率数字模糊效果不均问题"
+        }
+      ]
     },
     "xmrw5": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file_name": "downloads/LUMEN-Heartbeat-Watch5.face",
-      "versionCode": 65537
+      "versionCode": 65538,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化包体大小\n修复心率数字模糊效果不均问题\n修复在redmi watch5中黑屏的问题"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.0.1",
+      "version": "1.0.2",
       "file_name": "downloads/LUMEN-Heartbeat-Watch6.face",
-      "versionCode": 65537
+      "versionCode": 65538,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "优化包体大小\n修复心率数字模糊效果不均问题"
+        }
+      ]
     }
   },
   "ext": {}
