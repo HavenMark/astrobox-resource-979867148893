@@ -3,12 +3,12 @@
     "id": "979867148893",
     "restype": "watchface",
     "name": "LUMEN 心跳",
-    "description": "LUMEN 心跳 是一款将心率可视化融入极简光影美学的动态表盘。底部 U 型辉光与居中柔焦数字随心率在 七档光谱色相 间丝滑过渡；P-Q-R-S-T 心电轨迹、弧形脉动光点与底光呼吸均按 真实 BPM 周期 实时同频跳动，支持 Redmi Watch 5 / 6 及小米手环 9 / 10 Pro。\n\n推荐打开心率实时监测以获得更好的体验。",
+    "description": "LUMEN 心跳 是一款将心率可视化融入极简光影美学的动态表盘。底部 U 型辉光与居中柔焦数字随心率在 七档光谱色相 间丝滑过渡；P-Q-R-S-T 心电轨迹、弧形脉动光点与底光呼吸均按 真实 BPM 周期 实时同频跳动。\n\n推荐打开心率实时监测以获得更好的体验。",
     "preview": [
       "media/05_详情图_恒定脉动.webp",
       "media/03_详情图_动态心电.webp",
-      "media/04_详情图_多端适配.png",
-      "media/02_详情图_七色渐变.png"
+      "media/02_详情图_七色渐变.png",
+      "media/04_详情图_多端适配.png"
     ],
     "icon": "media/00_图标_1x1.webp",
     "cover": "media/01_主图_封面.png",
@@ -22,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.2.1",
-      "file_name": "downloads/LUMEN-Heartbeat-Band9Pro.face",
-      "versionCode": 66049,
+      "version": "1.2.2",
+      "file_name": "downloads/LUMEN-Heartbeat-Band9Pro-v1.2.2.face",
+      "versionCode": 66050,
       "updatelogs": [
+        {
+          "version": "1.2.2",
+          "content": "- 优化旧版本覆盖安装兼容性。\n- 修复心率、时间及日期初始化显示问题。\n- 优化动态效果刷新逻辑。"
+        },
         {
           "version": "1.2.1",
           "content": "优化包体大小\n修复心率数字模糊效果不均问题"
@@ -33,32 +37,29 @@
       ]
     },
     "xmb10p": {
-      "version": "1.2.1",
-      "file_name": "downloads/LUMEN-Heartbeat-Band10Pro.face",
-      "versionCode": 66049,
+      "version": "1.2.2",
+      "file_name": "downloads/LUMEN-Heartbeat-Band10Pro-v1.2.2.face",
+      "versionCode": 66050,
       "updatelogs": [
+        {
+          "version": "1.2.2",
+          "content": "- 优化旧版本覆盖安装兼容性。\n- 修复心率、时间及日期初始化显示问题。\n- 优化动态效果刷新逻辑。"
+        },
         {
           "version": "1.2.1",
           "content": "优化包体大小\n修复心率数字模糊效果不均问题"
         }
       ]
     },
-    "xmrw5": {
-      "version": "1.0.2",
-      "file_name": "downloads/LUMEN-Heartbeat-Watch5.face",
-      "versionCode": 65538,
+    "xmrw6": {
+      "version": "1.0.15",
+      "file_name": "downloads/LUMEN-Heartbeat-Watch6-v1.0.15.face",
+      "versionCode": 65551,
       "updatelogs": [
         {
-          "version": "1.0.2",
-          "content": "优化包体大小\n修复心率数字模糊效果不均问题\n修复在redmi watch5中黑屏的问题"
-        }
-      ]
-    },
-    "xmrw6": {
-      "version": "1.0.2",
-      "file_name": "downloads/LUMEN-Heartbeat-Watch6.face",
-      "versionCode": 65538,
-      "updatelogs": [
+          "version": "1.0.15",
+          "content": "- 优化旧版本覆盖安装兼容性。\n- 修复心率、时间及日期初始化显示问题。\n- 优化动态效果刷新逻辑。"
+        },
         {
           "version": "1.0.2",
           "content": "优化包体大小\n修复心率数字模糊效果不均问题"
