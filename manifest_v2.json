@@ -3,7 +3,7 @@
     "id": "979867148893",
     "restype": "watchface",
     "name": "LUMEN 心跳",
-    "description": "LUMEN 心跳 是一款将心率可视化融入极简光影美学的动态表盘。底部 U 型辉光与居中柔焦数字随心率在 七档光谱色相 间丝滑过渡；P-Q-R-S-T 心电轨迹、弧形脉动光点与底光呼吸均按 真实 BPM 周期 实时同频跳动。\n\n推荐打开心率实时监测以获得更好的体验。",
+    "description": "LUMEN 心跳 是一款将心率可视化融入极简光影美学的动态表盘。底部 U 型辉光与居中柔焦数字随心率在 七档光谱色相 间丝滑过渡；P-Q-R-S-T 心电轨迹、弧形脉动光点与底光呼吸均按 真实 BPM 周期 实时同频跳动。\n\nPS:红米watch5文件为抖音群友”@易涵“适配并上传。红米watch5因固件不支持lua表盘，所以无法获得和其他型号相同的效果，请自行选择下载。\n\n推荐打开心率实时监测以获得更好的体验。",
     "preview": [
       "media/05_详情图_恒定脉动.webp",
       "media/03_详情图_动态心电.webp",
@@ -63,6 +63,17 @@
         {
           "version": "1.0.2",
           "content": "优化包体大小\n修复心率数字模糊效果不均问题"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/LUMEN-Heartbeat-RW5-native-v2-anim.face",
+      "versionCode": 65792,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "注意：本watch5版本为群友自发适配，效果会与其他设备有异，请自行决定。"
         }
       ]
     }
